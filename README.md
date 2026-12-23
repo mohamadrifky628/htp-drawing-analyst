@@ -63,6 +63,21 @@ git pull
 
 ---
 
+## Cara Menggunakan di ChatGPT & Gemini (Web)
+
+Jika Anda menggunakan ChatGPT atau Gemini di browser, Anda tetap bisa memakai skill ini dengan menyalin isi [`SKILL.md`](./SKILL.md) (mulai dari baris `# HTP Drawing Analyst...` ke bawah, tanpa blok `---` di bagian paling atas).
+
+### Di ChatGPT
+- **Custom GPT (ChatGPT Plus/Team):** Buka **Explore GPTs** → **+ Create** → tab **Configure** → beri nama `HTP Drawing Analyst` → tempel isi `SKILL.md` ke kolom **Instructions** → klik **Create / Save**.
+- **Projects (ChatGPT Plus):** Buat Project baru → tempel isi `SKILL.md` di **Project Instructions** (atau unggah file `SKILL.md` di **Project Files**).
+- **Akun Gratis:** Unggah file `SKILL.md` bersamaan dengan gambar HTP di awal chat, lalu tulis: *"Ikuti seluruh panduan di file SKILL.md ini untuk menganalisis gambar berikut."*
+
+### Di Gemini ([gemini.google.com](https://gemini.google.com))
+- **Gems (Direkomendasikan):** Buka **Gem manager** → **New Gem** → beri nama `HTP Drawing Analyst` → tempel isi `SKILL.md` ke kolom **Instructions** → klik **Save**.
+- **Chat Biasa:** Unggah file `SKILL.md` bersamaan dengan gambar HTP di chat yang sama, lalu tulis: *"Gunakan instruksi pada file SKILL.md ini untuk menganalisis gambar berikut."*
+
+---
+
 ## Cara Menggunakan Setelah Terpasang
 
 Setelah file `SKILL.md` berada di folder skills, skill akan **terdeteksi otomatis** saat Anda mengunggah gambar HTP/BAUM/DAP atau meminta analisis gambar.
